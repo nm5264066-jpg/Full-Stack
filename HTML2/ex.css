@@ -1,0 +1,54 @@
+*{
+  margin: ;
+}
+p{
+  color: blueviolet;  
+}
+.para{
+  color: brown;
+}
+#fh{
+  color:rgb(247, 138, 6)
+}
+#fg{
+  color: rgb(230, 14, 176); font-family: 'Courier New', Courier, monospace;
+}
+#ff{
+  font-size: 50px;
+}
+p, #fg {
+  color: black; 
+  font-family: 'Courier New', Courier, monospace;
+  font-weight:600px;
+  font-style: italic;
+  font-size: 20px;
+  letter: spacing 0; ;
+  line: height 20px; ;
+  border-bottom: 2px solid rgb(34, 34, 233);
+  background-color: aqua;
+
+}
+#ff{
+  background-color: aliceblue;
+  background-image: url(download\ \(1\).jpg);
+  background-position: 20px;
+  background-attachment: fixed;
+  border-radius: 300px;
+    
+}
+#sg{
+  border: 2px dashed black;
+  background-color: chocolate;
+  padding:10px 200px;
+  color: rgb(0, 255, 0);
+}
+#f{
+  border-color: rgb(223, 128, 128);
+  border-width: 15px;
+  border-style: solid;
+  height:200px;
+  width:200px;
+  border-radius:500px ;
+  margin:2px 300px;
+  
+}

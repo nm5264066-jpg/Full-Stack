@@ -1,0 +1,14 @@
+.par{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+}
+
+.tas{
+    height: 150px;
+    width: 150px;
+    display: flex;
+    background-color: brown;
+}
